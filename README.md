@@ -40,6 +40,7 @@ OBSIDIAN OS does not claim perfect security. Software controls cannot fully defe
 
 ## Repository guide
 
+- `AI_START_HERE.md` — entrypoint for Claude Web and other chat-based AI sessions.
 - `CLAUDE.md` — instructions for AI coding agents.
 - `HANDOFF.md` — current session handoff.
 - `PROJECT_STATUS.md` — verified project status.
