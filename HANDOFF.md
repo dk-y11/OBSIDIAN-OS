@@ -10,7 +10,7 @@
 - Implementation: NOT STARTED.
 
 ## Last verified repository state
-- Latest verified bootstrap commit before this handoff refresh: `304686c5ad8876ea4fd85cf372a2d2c8cd9ec40b`
+- Latest verified bootstrap commit before this handoff refresh: `2d6edc813b8b2ae56ed1a986589154b6d935a9ab`
 - Repository bootstrap files were created on `main`; inspect the live branch head before continuing.
 - No OS image, kernel build, Rust security service, installer, or hardware validation is claimed.
 
