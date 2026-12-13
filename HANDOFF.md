@@ -10,8 +10,8 @@
 - Implementation: NOT STARTED.
 
 ## Last verified repository state
-- Initial repository commit: `fb1dd78bf156c5334bd131d4c5686ff7ff4b2a25`
-- This handoff file is part of the initial documentation bootstrap and must be updated with the resulting commit after the bootstrap is complete.
+- Latest verified bootstrap commit before this handoff refresh: `304686c5ad8876ea4fd85cf372a2d2c8cd9ec40b`
+- Repository bootstrap files were created on `main`; inspect the live branch head before continuing.
 - No OS image, kernel build, Rust security service, installer, or hardware validation is claimed.
 
 ## Completed
